@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="512" height="512" role="img" aria-labelledby="title">
+  <title id="title">PMYS</title>
+  <rect width="256" height="256" rx="50" fill="#2563eb"/>
+  <g fill="#fff">
+    <path d="M49 183l20-66q2-7 9-7h24l-22 73z"/>
+    <path d="M93 183l33-109q2-7 9-7h24l-35 116z"/>
+    <path d="M137 183l27-89q2-7 9-7h24l-29 96z"/>
+  </g>
+</svg>
