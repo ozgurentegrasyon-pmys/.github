@@ -3,3 +3,5 @@
 # PMYS
 
 Pardus yüklü bilgisayarların durumunu izlemek, ağ erişimini ve güvenlik ilkelerini tek merkezden yönetmek için PMYS’yi geliştiriyoruz.
+
+[Kurulum](https://github.com/ozgurentegrasyon-pmys/pmys#kurulum)
