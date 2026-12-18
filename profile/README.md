@@ -6,6 +6,6 @@ Pardus yüklü bilgisayarların durumunu izlemek, ağ erişimini ve güvenlik il
 
 Sunucuya PMYS panelini kurun. Pardus istemcilerine kurulacak ajanı panelde **İstemciler → Ajanı indir (.deb)** yoluyla alabilirsiniz.
 
-- [PMYS 0.1.7 kurulumu](https://github.com/ozgurentegrasyon-pmys/pmys#kurulum)
-- [Pardus ajanı 0.1.3-1 ve SHA-256 dosyası](https://github.com/ozgurentegrasyon-pmys/pmys-agent/releases/tag/v0.1.3-1)
+- [PMYS 0.1.8 kurulumu](https://github.com/ozgurentegrasyon-pmys/pmys#kurulum)
+- [Pardus ajanı 0.1.3-3 ve SHA-256 dosyası](https://github.com/ozgurentegrasyon-pmys/pmys-agent/releases/tag/v0.1.3-3)
 - [Docker Hub’da panel imajı](https://hub.docker.com/r/cserma/pmys-main)
